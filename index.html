@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Influencer</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-slate-100 via-sky-50 to-cyan-100 p-4 md:p-6 text-slate-800">
+
+  <div class="pointer-events-none fixed -top-24 -left-20 w-72 h-72 rounded-full bg-blue-300/40 blur-3xl"></div>
+  <div class="pointer-events-none fixed -bottom-24 -right-16 w-80 h-80 rounded-full bg-blue-200/45 blur-3xl"></div>
+
+  <main class="max-w-7xl mx-auto">
+
+  <!-- HEADER -->
+  <div class="mb-6 bg-blue-900/95 backdrop-blur-sm border border-blue-800/80 rounded-2xl p-5 shadow-sm">
+    <h1 class="text-3xl font-bold tracking-tight text-white">Dashboard de Rendimiento AA Motor Auto Sales</h1>
+    <p class="text-blue-100 mt-1">Resumen de negocio y performance</p>
+  </div>
+
+  <!-- 🔝 KPIs -->
+  <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-8">
+    
+    <div class="bg-blue-500 p-4 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <p class="text-sm text-blue-100">Ingresos (€)</p>
+      <h2 class="text-2xl font-bold text-white">€4,250</h2>
+    </div>
+
+    <div class="bg-blue-500 p-4 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <p class="text-sm text-blue-100">Ventas</p>
+      <h2 class="text-2xl font-bold text-white">85</h2>
+    </div>
+
+    <div class="bg-blue-500 p-4 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <p class="text-sm text-blue-100">Conversión</p>
+      <h2 class="text-2xl font-bold text-white">3.2%</h2>
+    </div>
+
+    <div class="bg-blue-500 p-4 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <p class="text-sm text-blue-100">Engagement</p>
+      <h2 class="text-2xl font-bold text-white">6.8%</h2>
+    </div>
+
+    <div class="bg-blue-500 p-4 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <p class="text-sm text-blue-100">CTR</p>
+      <h2 class="text-2xl font-bold text-white">1.4%</h2>
+    </div>
+
+    <div class="bg-blue-500 p-4 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+      <p class="text-sm text-blue-100">ROI</p>
+      <h2 class="text-2xl font-bold text-white">220%</h2>
+    </div>
+
+  </div>
+
+  <!-- 📊 DRIVERS -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+
+    <!-- Funnel -->
+    <div class="bg-blue-50/90 backdrop-blur-sm border border-blue-200/80 p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <h3 class="font-semibold mb-4">Funnel de Conversión</h3>
+      <ul class="space-y-2">
+        <li>Impresiones: 50,000</li>
+        <li>Clics: 5,000</li>
+        <li>Leads: 500</li>
+        <li>Ventas: 85</li>
+      </ul>
+    </div>
+
+    <!-- Rendimiento por plataforma -->
+    <div class="bg-blue-50/90 backdrop-blur-sm border border-blue-200/80 p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <h3 class="font-semibold mb-4">Plataformas</h3>
+      <ul class="space-y-2">
+        <li>Instagram: €2,000</li>
+        <li>TikTok: €1,500</li>
+        <li>YouTube: €750</li>
+      </ul>
+    </div>
+
+    <!-- Productos -->
+    <div class="bg-blue-50/90 backdrop-blur-sm border border-blue-200/80 p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <h3 class="font-semibold mb-4">Rendimiento por Producto</h3>
+      <ul class="space-y-2">
+        <li>Producto A (€50): 40 ventas</li>
+        <li>Producto B (€120): 20 ventas</li>
+        <li>Producto C (€80): 25 ventas</li>
+      </ul>
+    </div>
+
+    <!-- Engagement -->
+    <div class="bg-blue-50/90 backdrop-blur-sm border border-blue-200/80 p-6 rounded-2xl shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+      <h3 class="font-semibold mb-4">Engagement</h3>
+      <div class="space-y-4">
+        <div>
+          <div class="flex justify-between text-sm mb-1">
+            <span class="text-gray-600">Likes</span>
+            <span class="font-semibold text-blue-600">12,000</span>
+          </div>
+          <div class="w-full h-3 bg-blue-200 rounded-full overflow-hidden">
+            <div class="h-full bg-blue-500 rounded-full" style="width: 100%;"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-sm mb-1">
+            <span class="text-gray-600">Comentarios</span>
+            <span class="font-semibold text-blue-600">2,300</span>
+          </div>
+          <div class="w-full h-3 bg-blue-200 rounded-full overflow-hidden">
+            <div class="h-full bg-blue-500 rounded-full" style="width: 19%;"></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="flex justify-between text-sm mb-1">
+            <span class="text-gray-600">Compartidos</span>
+            <span class="font-semibold text-blue-600">1,100</span>
+          </div>
+          <div class="w-full h-3 bg-blue-200 rounded-full overflow-hidden">
+            <div class="h-full bg-blue-500 rounded-full" style="width: 9%;"></div>
+          </div>
+        </div>
+
+        <div class="pt-2 border-t text-xs text-gray-500">
+          Referencia visual basada en el valor más alto (Likes = 100%).
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 📋 TABLAS -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+    <!-- Tabla productos -->
+    <div class="bg-blue-50/90 backdrop-blur-sm border border-blue-200/80 p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300">
+      <h3 class="font-semibold mb-4">Productos</h3>
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="text-left text-gray-500 border-b">
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Ventas</th>
+            <th>Comisión</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b hover:bg-slate-50 transition-colors duration-200">
+            <td>A</td>
+            <td>€50</td>
+            <td>40</td>
+            <td>€300</td>
+          </tr>
+          <tr class="border-b hover:bg-slate-50 transition-colors duration-200">
+            <td>B</td>
+            <td>€120</td>
+            <td>20</td>
+            <td>€360</td>
+          </tr>
+          <tr class="hover:bg-slate-50 transition-colors duration-200">
+            <td>C</td>
+            <td>€80</td>
+            <td>25</td>
+            <td>€300</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Tabla plataformas -->
+    <div class="bg-blue-50/90 backdrop-blur-sm border border-blue-200/80 p-6 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300">
+      <h3 class="font-semibold mb-4">Plataformas</h3>
+      <table class="w-full text-sm">
+        <thead>
+          <tr class="text-left text-gray-500 border-b">
+            <th>Plataforma</th>
+            <th>Alcance</th>
+            <th>Conversiones</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="border-b hover:bg-slate-50 transition-colors duration-200">
+            <td>Instagram</td>
+            <td>20k</td>
+            <td>45</td>
+          </tr>
+          <tr class="border-b hover:bg-slate-50 transition-colors duration-200">
+            <td>TikTok</td>
+            <td>18k</td>
+            <td>30</td>
+          </tr>
+          <tr class="hover:bg-slate-50 transition-colors duration-200">
+            <td>YouTube</td>
+            <td>12k</td>
+            <td>10</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  </main>
+
+</body>
+</html>
